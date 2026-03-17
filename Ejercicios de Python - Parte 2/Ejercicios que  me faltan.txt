@@ -1,0 +1,66 @@
+ESTOS SON PARA LA SEMANA QUE VIENE
+
+**🐍 PARTE 2: Ejercicios de Python (Listas, Condicionales y Bucles)**
+
+**🟢 Nivel: Fácil**
+
+
+**🔍 Ejercicio 2: Filtrado de Números Pares**
+**📌 Enunciado:** A partir de una lista de números enteros, cree una nueva lista que contenga únicamente los números pares de la lista original.
+**⚙️ Requerimientos:**
+Declarar una lista inicial y una lista vacía para los resultados.
+Utilizar un bucle y el operador módulo (%).
+Usar el método append() para agregar elementos a la nueva lista.
+
+**🟡 Nivel: Intermedio**
+
+**📊 Ejercicio 3: Búsqueda de Máximo y Mínimo**
+**📌 Enunciado:** Encuentre el número mayor y el número menor dentro de una lista de números, sin utilizar las funciones max() ni min().
+**⚙️ Requerimientos:**
+Recorrer la lista con un bucle.
+Utilizar estructuras condicionales para comparar cada número con las variables de máximo y mínimo actual.
+
+**🔄 Ejercicio 4: Inversión de Lista**
+**📌 Enunciado:** Dada una lista, invierta el orden de sus elementos y guárdelos en una nueva lista, sin usar el método reverse() ni rebanado (slicing [::-1]).
+**⚙️ Requerimientos:**
+Utilizar un bucle while o for con índices.
+Extraer los elementos desde el último índice hasta el primero y agregarlos a la nueva estructura.
+
+**🔢 Ejercicio 5: Conteo de Ocurrencias**
+**📌 Enunciado:** Solicite al usuario un número y cuente cuántas veces aparece ese valor exacto dentro de una lista predefinida.
+**⚙️ Requerimientos:**
+Declarar una lista con elementos repetidos.
+Utilizar un bucle for y un condicional if para incrementar un contador si hay coincidencia.
+
+**🧹 Ejercicio 6: Eliminación de Duplicados**
+**📌 Enunciado:** A partir de una lista con elementos repetidos, genere una nueva lista que contenga los mismos elementos pero sin valores duplicados.
+**⚙️ Requerimientos:**
+Recorrer la lista original con un bucle.
+Verificar con un condicional y el operador in si el elemento ya existe en la nueva lista antes de agregarlo.
+
+**🔴 Nivel: Avanzado**
+
+**🔗 Ejercicio 7: Intersección de Listas**
+**📌 Enunciado:** Dadas dos listas distintas, cree una tercera lista que contenga solo los elementos que están presentes en ambas listas originales.
+**⚙️ Requerimientos:**
+Utilizar bucles anidados o un solo bucle con el operador in.
+Asegurar mediante condicionales que la lista resultante no contenga elementos duplicados.
+
+**⚖️ Ejercicio 8: Verificación de Palíndromo en Lista**
+**📌 Enunciado:** Determine si una lista de caracteres o números se lee exactamente igual de izquierda a derecha que de derecha a izquierda.
+**⚙️ Requerimientos:**
+Utilizar índices y un bucle para comparar el primer elemento con el último, el segundo con el penúltimo, etc.
+Detener la ejecución y evaluar como falso si se encuentra una diferencia.
+
+**📶 Ejercicio 9: Ordenamiento Básico (Método Burbuja)**
+**📌 Enunciado:** Ordene los elementos de una lista de números en orden ascendente sin utilizar el método sort() ni la función sorted().
+**⚙️ Requerimientos:**
+Implementar el algoritmo de ordenamiento de burbuja.
+Utilizar bucles anidados.
+Intercambiar la posición de los elementos adyacentes mediante una variable temporal si el primero es mayor que el segundo.
+
+**🧮 Ejercicio 10: Suma de la Diagonal Principal de una Matriz**
+**📌 Enunciado:** Dada una matriz cuadrada representada como una lista de listas (ejemplo, de 3x3), calcule la suma de los elementos de su diagonal principal.
+**⚙️ Requerimientos:**
+Declarar una lista que contenga otras listas de igual tamaño.
+Utilizar un bucle for para acceder a los elementos donde el índice de la fila es igual al índice de la columna para realizar la suma.
